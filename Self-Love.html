@@ -1,0 +1,143 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Студия Маникюра</title>
+<style>
+body { font-family: Arial, sans-serif; margin:0; padding:0; color:#222; background:#fafafa; }
+header { background:linear-gradient(90deg,#f8cdd1,#ffdede); padding:30px 20px; text-align:center; }
+.container { max-width:1000px; margin:20px auto; padding:0 15px; }
+h1 { margin:0 0 10px; font-size:28px; }
+p.lead { margin:0; color:#444; }
+nav { text-align:center; margin-top:15px; }
+nav a { margin:0 8px; color:#333; text-decoration:none; font-weight:600; }
+section { background:#fff; border-radius:8px; padding:18px; box-shadow:0 2px 6px rgba(0,0,0,0.06); margin-bottom:18px; }
+.services { display:flex; gap:12px; flex-wrap:wrap; }
+.service { flex:1 1 220px; border:1px solid #eee; padding:12px; border-radius:6px; }
+.price-list { display:flex; flex-direction:column; gap:8px; }
+.price-item { display:flex; justify-content:space-between; padding:8px; border-bottom:1px solid #f0f0f0; }
+.gallery { display:flex; gap:10px; flex-wrap:wrap; }
+.gallery img { width:calc(33% - 8px); border-radius:6px; }
+.contacts { display:flex; gap:20px; flex-wrap:wrap; align-items:center; }
+footer { text-align:center; padding:12px; color:#666; font-size:14px; margin-top:8px; }
+@media(max-width:600px){ .gallery img{width:100%} .services{flex-direction:column} }
+</style>
+</head>
+<body>
+<header>
+<h1>Студия Маникюра "Любовь к себе"</h1>
+<p class="lead">Профессиональный уход за руками и ногтями. Безопасно · Трендово · Долговечно</p>
+<nav>
+<a href="#services">Услуги</a>
+<a href="#prices">Прайс</a>
+<a href="#gallery">Галерея</a>
+<a href="#reviews">Отзывы</a>
+<a href="#contacts">Контакты</a>
+</nav>
+</header>
+<div class="container">
+<section id="about">
+<h2>О студии</h2>
+<p>Наша студия предлагает качественный маникюр и педикюр, покрытие гель-лаком, дизайн ногтей, укрепление и лечение. Используем стерильные инструменты, профессиональную косметику и индивидуальный подход к каждому клиенту.</p>
+</section>
+<section id="services">
+<h2>Услуги</h2>
+<div class="services">
+<div class="service">
+<h3>Классический маникюр</h3>
+<p>Обрезной или аппаратный, с уходом за кутикулой и массажем.</p>
+</div>
+<div class="service">
+<h3>Гель-лак</h3>
+<p>Долговечное покрытие до 3-4 недель, стойкость и блеск.</p>
+</div>
+<div class="service">
+<h3>Наращивание ногтей</h3>
+<p>Формирование длины и формы с использованием геля или акрила.</p>
+</div>
+<div class="service">
+<h3>Дизайн</h3>
+<p>Френч, омбре, стразы, рисунки и сезонные тренды.</p>
+</div>
+</div>
+</section>
+<section id="prices">
+<h2>Прайс</h2>
+<div class="price-list">
+<div class="price-item"><span>Классический маникюр</span><strong>1200 ₽</strong></div>
+<div class="price-item"><span>Гель-лак</span><strong>1700 ₽</strong></div>
+<div class="price-item"><span>Снятие гель-лака</span><strong>300 ₽</strong></div>
+<div class="price-item"><span>Наращивание </span><strong>2700 ₽</strong></div>
+<div class="price-item"><span>Дизайн </span><strong>от 200 ₽</strong></div>
+</div>
+<p style="margin-top:10px; font-size:13px; color:#666">Цены примерные и могут отличаться в зависимости от сложности работы.</p>
+</section>
+<section id="gallery">
+<b>Галерея</b>
+<div class="gallery">
+<img src="1.png" />
+<img src="2.png" />
+<img src="3.png" />
+</div>
+</section>
+<section id="reviews">
+<b>Отзывы — средний рейтинг 4.9</b>
+<span>★★★★★ 4,9 • 1 254 отзыва</span>
+<div class="reviews">
+<div class="review">
+<img class="avatar" src="anna.png" width="40" height="40">
+<div class="review-body">
+<div class="review-header">
+<strong class="name">Анна</strong>
+<span class="rating">★★★★★</span>
+<span class="date">2025-08-12</span>
+</div>
+<p class="text">Очень понравился маникюр, мастера вежливые и аккуратные. Рекомендую!</p>
+</div>
+</div>
+<div class="review">
+<img class="avatar" src="ivan.png" width="40" height="40">
+<div class="review-body">
+<div class="review-header">
+<strong class="name">Иван</strong>
+<span class="rating">★★★★☆</span>
+<span class="date">2025-07-30</span>
+</div>
+<p class="text">Хорошая работа, немного задержали по времени, но результат отличный.</p>
+</div>
+</div>
+<div class="review">
+<img class="avatar" src="olga.png" width="40" height="40">
+<div class="review-body">
+<div class="review-header">
+<strong class="name">Ольга</strong>
+<span class="rating">★★★★★</span>
+<span class="date">2025-06-15</span>
+</div>
+<p class="text">Люблю этот салон! Всегда красиво и аккуратно.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="contacts">
+Контакты
+<div class="contacts">
+<div>
+<p><strong>Адрес</strong><br/>г. Казань, ул. Гагарина, 87</p>
+<p><strong>Телефон</strong><br/><a href="tel:+79655930605">+7 (965)593-06-05</a></p>
+<p><strong>Время работы</strong><br/>Пн–Пт 8:00–21:00, Сб 9:00–20:00</p>
+</div>
+<div>
+<p><strong>Запись</strong><br/>Онлайн или по телефону. Приходите на 5–10 минут раньше для заполнения анкеты.</p>
+</div>
+</div>
+</section>
+</div>
+<footer>
+© Студия Маникюра "Любовь к себе" — Красота ваших рук
+</footer>
+</body>
+</html>
+<a href="file:///C:/Users/user/Desktop/сайт/авсампиртоьлбд.html"> </a>
+<a href="https://github.com/katushik02/Self-love.git"> </a>
